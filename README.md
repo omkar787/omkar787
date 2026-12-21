@@ -10,6 +10,7 @@
 - 🔭 Building backend services and serverless data pipelines at **Quantiphi**, Mumbai.
 - 🧠 Deep in **LLM / RAG** application patterns — retrieval, agents, evals.
 - ☁️ Certified across **AWS**, **HashiCorp Terraform**, and **Snowflake**.
+- 🌐 Portfolio: [omkarbhoir.dev](https://omkarbhoir.dev)
 - 📫 Reach me: [bomkar.codes@gmail.com](mailto:bomkar.codes@gmail.com) · [@OmkarCodes](https://twitter.com/OmkarCodes) · ✍️ [Omkar's Tech Blog](https://omkartech.hashnode.dev) · 😄 He/Him
 
 ## 🛠️ Tech I work with
@@ -64,6 +65,7 @@
 
 ## 🤝 Connect
 
+<a href="https://omkarbhoir.dev"><img src="https://img.shields.io/badge/omkarbhoir.dev-2962FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://in.linkedin.com/in/omkar-bhoir"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/omkar787"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://twitter.com/OmkarCodes"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
